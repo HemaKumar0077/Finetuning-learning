@@ -1,0 +1,1 @@
+These are my leanings for the fineruning course Finetuning **Transformer Models** from codecademy platform.  
